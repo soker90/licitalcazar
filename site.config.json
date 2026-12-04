@@ -215,16 +215,16 @@
         "paragraphs": [
           "Para interpretar los análisis históricos con honestidad intelectual y rigor estadístico, es imprescindible distinguir dos etapas temporales bien diferenciadas:",
           "Cobertura según Registros Oficiales",
-          "Con la entrada en vigor de la Ley 9/2017 de Contratos del Sector Público (LCSP) el 9 de marzo de 2018, la publicación telemática en la PLACSP en esquemas estructurados CODICE pasó a ser preceptiva para todos los entes locales. LicitAlcázar ofrece cobertura completa según los registros PLACSP incluidos en nuestra extracción desde 2018 para los 5 entes del sector público municipal. Por rigor epistemológico, se distingue entre: 1) los registros formalmente disponibles en PLACSP; 2) los datos efectivamente capturados en las extracciones del perfil; y 3) la cobertura temporal, sin presumir la inexistencia de contratación no volcada a la plataforma estatal por los cauces obligatorios.",
+          "La Ley 9/2017, de Contratos del Sector Público (LCSP), entró en vigor el 9 de marzo de 2018 ([texto oficial en el BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902)). La PLACSP es la fuente principal de los registros analizados en LicitAlcázar ([portal oficial](https://contrataciondelestado.es/)). La existencia de obligaciones de publicidad no garantiza que la extracción del portal reúna todos los expedientes ni que la serie histórica sea homogénea. Por ello, distinguimos entre la fecha del primer registro localizado, los registros efectivamente descargados y la actividad contractual real, que no puede deducirse íntegramente de una serie de publicaciones.",
           "Archivo Histórico Pre-LCSP",
-          "Bajo el anterior TRLCSP de 2011, los ayuntamientos alojaban sus licitaciones en perfiles municipales propios en PDF o anuncios escaneados en el BOP de Ciudad Real, sin APIs públicas ni esquemas abiertos normalizados. La plataforma estatal PLACSP no era vinculante para contratos menores locales. Por rigor metodológico y para evitar sesgos, LicitAlcázar documenta esta limitación estructural en lugar de extrapolar estimaciones artificiales no verificables.",
-          "La evolución temporal no refleja un cambio drástico en el ritmo de contratación municipal, sino tres factores de implantación técnica y normativa en la plataforma estatal PLACSP:",
+          "Para los ejercicios anteriores a marzo de 2018 no se dispone en esta extracción de una serie estructurada y homogénea equivalente a la actual. Los expedientes podían publicarse en perfiles de contratante y boletines oficiales con formatos distintos. Esta ausencia en la base de LicitAlcázar no debe interpretarse como ausencia de contratación; por ese motivo no se extrapolan cifras históricas que no puedan contrastarse con registros identificables.",
+          "Las diferencias de volumen entre ejercicios pueden deberse tanto a cambios en la actividad contractual como a cambios en la publicación, la captura y la incorporación de perfiles a PLACSP. La tabla resume hitos observados en la extracción; no permite atribuir por sí sola las variaciones a una única causa:",
           "Organismo / Entidad · Primer contrato en PLACSP · Contratos 2018–2019 · Causa técnica del volumen inicial",
-          "Ayuntamiento de Alcázar · 17 de abril de 2018 · 197 (93 en 2018 + 104 en 2019) · Arranque de la LCSP 9/2017 (marzo 2018). Integración progresiva de los contratos menores mediante gestores electrónicos municipales.",
-          "Aguas de Alcázar · 28 de marzo de 2022 · 0 (sin registros 2018–2021) · Empresa mixta de aguas. No habilitó su perfil de contratante en PLACSP hasta marzo de 2022 (previamente tramitaba en portal propio).",
-          "Patronato Municipal de Cultura · Agosto de 2018 · 2 (1 en 2018 + 1 en 2019) · Inicialmente solo publicaba contratos mayores. A partir de 2020-2021 integró el volcado masivo de contratos menores artísticos y eventos (~60-80/año).",
-          "Mancomunidad COMSERMANCHA · 20 de septiembre de 2018 · 33 (19 en 2018 + 14 en 2019) · Entidad supramunicipal (21 municipios). Adaptación paulatina a PLACSP iniciada a finales del ejercicio 2018.",
-          "Instituto Municipal de Deportes · Agosto de 2018 · 6 (3 en 2018 + 3 en 2019) · Contratación habitualmente centralizada a través del propio Ayuntamiento de Alcázar.",
+          "Ayuntamiento de Alcázar · 17 de abril de 2018 · 197 (93 en 2018 + 104 en 2019) · Primer registro y recuentos observados en la extracción de LicitAlcázar; no acreditan por sí solos la integridad de la serie.",
+          "Aguas de Alcázar · 28 de marzo de 2022 · 0 (sin registros 2018–2021) · No se han localizado registros en la extracción para esos ejercicios; no equivale a demostrar que no hubiera contratación.",
+          "Patronato Municipal de Cultura · Agosto de 2018 · 2 (1 en 2018 + 1 en 2019) · El aumento posterior de registros no permite atribuir por sí solo el cambio a una causa única.",
+          "Mancomunidad COMSERMANCHA · 20 de septiembre de 2018 · 33 (19 en 2018 + 14 en 2019) · Entidad supramunicipal que presta servicios a 21 municipios; sus importes no son gasto exclusivo de Alcázar.",
+          "Instituto Municipal de Deportes · Agosto de 2018 · 6 (3 en 2018 + 3 en 2019) · Parte de su contratación puede figurar en el perfil del Ayuntamiento y no en el perfil propio.",
           "Otras administraciones territoriales adjudican obras y servicios ejecutados íntegramente dentro del término de Alcázar de San Juan (por ejemplo, el mantenimiento del Hospital General La Mancha Centro a través del SESCAM, centros educativos comarcales o la red de carreteras provinciales como la CR-1222).",
           "Portal de Datos Abiertos JCCM",
           "Explorados los volcados del portal datosabiertos.castillalamancha.es para contratos menores y mayores de Sanidad, Educación y Fomento con destino territorial en Alcázar.",
@@ -242,7 +242,7 @@
           {
             "type": "subcard",
             "title": "Desde marzo de 2018 hasta la actualidad (LCSP)",
-            "text": "Con la entrada en vigor de la **Ley 9/2017 de Contratos del Sector Público (LCSP)** el 9 de marzo de 2018, la publicación telemática en la PLACSP en esquemas estructurados CODICE pasó a ser preceptiva para todos los entes locales. LicitAlcázar ofrece **cobertura completa según los registros PLACSP incluidos en nuestra extracción desde 2018** para los 5 entes del sector público municipal. Por rigor epistemológico, se distingue entre: 1) los *registros formalmente disponibles en PLACSP*; 2) los *datos efectivamente capturados* en las extracciones del perfil; y 3) la *cobertura temporal*, sin presumir la inexistencia de contratación no volcada a la plataforma estatal por los cauces obligatorios.",
+            "text": "La Ley 9/2017, de Contratos del Sector Público (LCSP), entró en vigor el 9 de marzo de 2018 ([texto oficial en el BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902)). La PLACSP es la fuente principal de los registros analizados en LicitAlcázar ([portal oficial](https://contrataciondelestado.es/)). La existencia de obligaciones de publicidad no garantiza que la extracción del portal reúna todos los expedientes ni que la serie histórica sea homogénea. Por ello, distinguimos entre la fecha del primer registro localizado, los registros efectivamente descargados y la actividad contractual real, que no puede deducirse íntegramente de una serie de publicaciones.",
             "tone": "emerald",
             "columns": 2,
             "badge": "Cobertura según Registros Oficiales"
@@ -250,14 +250,14 @@
           {
             "type": "subcard",
             "title": "Periodo 2013 – febrero de 2018",
-            "text": "Bajo el anterior *TRLCSP de 2011*, los ayuntamientos alojaban sus licitaciones en perfiles municipales propios en PDF o anuncios escaneados en el BOP de Ciudad Real, sin APIs públicas ni esquemas abiertos normalizados. La plataforma estatal PLACSP no era vinculante para contratos menores locales. Por rigor metodológico y para evitar sesgos, LicitAlcázar documenta esta limitación estructural en lugar de extrapolar estimaciones artificiales no verificables.",
+            "text": "Para los ejercicios anteriores a marzo de 2018 no se dispone en esta extracción de una serie estructurada y homogénea equivalente a la actual. Los expedientes podían publicarse en perfiles de contratante y boletines oficiales con formatos distintos. Esta ausencia en la base de LicitAlcázar no debe interpretarse como ausencia de contratación; por ese motivo no se extrapolan cifras históricas que no puedan contrastarse con registros identificables.",
             "tone": "orange",
             "columns": 2,
             "badge": "Archivo Histórico Pre-LCSP"
           },
           {
             "type": "heading",
-            "text": "¿Por qué en 2018 (116 contratos) y 2019 (122 contratos) hay significativamente menos expedientes que en años posteriores (~300/año)?",
+            "text": "¿Cómo interpretar las diferencias de volumen entre los primeros ejercicios y los posteriores?",
             "card": {
               "tone": "slate",
               "layout": "featured"
@@ -273,38 +273,38 @@
               "Organismo / Entidad",
               "Primer contrato en PLACSP",
               "Contratos 2018–2019",
-              "Causa técnica del volumen inicial"
+              "Contexto para interpretar la serie"
             ],
             "rows": [
               [
                 "Ayuntamiento de Alcázar",
                 "17 de abril de 2018",
                 "197 (93 en 2018 + 104 en 2019)",
-                "Arranque de la LCSP 9/2017 (marzo 2018). Integración progresiva de los contratos menores mediante gestores electrónicos municipales."
+                "La fecha corresponde al primer registro localizado en la extracción. Los recuentos reflejan publicaciones capturadas, no necesariamente toda la actividad contractual."
               ],
               [
                 "Aguas de Alcázar",
                 "28 de marzo de 2022",
                 "0 (sin registros 2018–2021)",
-                "Empresa mixta de aguas. No habilitó su perfil de contratante en PLACSP hasta marzo de 2022 (previamente tramitaba en portal propio)."
+                "No hay registros en esta extracción para 2018–2021. Esto no permite concluir que no hubiera contratación fuera de PLACSP."
               ],
               [
                 "Patronato Municipal de Cultura",
                 "Agosto de 2018",
                 "2 (1 en 2018 + 1 en 2019)",
-                "Inicialmente solo publicaba contratos mayores. A partir de 2020-2021 integró el volcado masivo de contratos menores artísticos y eventos (~60-80/año)."
+                "El número de registros aumenta en ejercicios posteriores. La serie, por sí sola, no permite atribuir el cambio a una causa única."
               ],
               [
                 "Mancomunidad COMSERMANCHA",
                 "20 de septiembre de 2018",
                 "33 (19 en 2018 + 14 en 2019)",
-                "Entidad supramunicipal (21 municipios). Adaptación paulatina a PLACSP iniciada a finales del ejercicio 2018."
+                "Entidad supramunicipal que presta servicios a 21 municipios; sus importes no son gasto exclusivo de Alcázar."
               ],
               [
                 "Instituto Municipal de Deportes",
                 "Agosto de 2018",
                 "6 (3 en 2018 + 3 en 2019)",
-                "Contratación habitualmente centralizada a través del propio Ayuntamiento de Alcázar."
+                "Los registros del perfil propio no tienen por qué recoger los expedientes tramitados desde el perfil del Ayuntamiento."
               ]
             ]
           },
@@ -2161,38 +2161,38 @@
   "authorityHistory": [
     {
       "match": "Aguas de Alcázar",
-      "badge": "Alta en PLACSP: Marzo 2022",
-      "title": "Integración en la Plataforma Estatal desde marzo de 2022",
-      "description": "Aguas de Alcázar (empresa mixta municipal) comenzó a publicar sus licitaciones en la Plataforma de Contratación del Sector Público a partir del 28 de marzo de 2022.",
-      "detail": "La ausencia de contratos registrados entre 2018 y 2021 responde a que sus expedientes se tramitaban previamente en el portal web corporativo propio de la empresa de aguas y no en los canales abiertos unificados de PLACSP."
+      "badge": "Primer registro PLACSP: marzo 2022",
+      "title": "Registros disponibles desde marzo de 2022",
+      "description": "El primer registro localizado en la extracción de LicitAlcázar es del 28 de marzo de 2022.",
+      "detail": "La fecha identifica el primer registro localizado, no demuestra por sí sola que la entidad no contratara anteriormente. Más contexto en la metodología."
     },
     {
       "match": "Patronato Municipal de Cultura",
-      "badge": "Volcado sistemático: 2020-2021",
-      "title": "Digitalización e integración de contratos menores desde 2020-2021",
-      "description": "En los ejercicios 2018 y 2019 únicamente se volcaron a la plataforma estatal licitaciones mayores aisladas (1 contrato anual).",
-      "detail": "A partir de 2020 y consolidado en 2021, el Patronato incorporó el volcado sistemático de la totalidad de sus contratos menores de programación artística, espectáculos festivos y eventos culturales, pasando a registrar entre 55 y 80 contratos anuales."
+      "badge": "Más registros menores desde 2020",
+      "title": "Cambio en el volumen de registros",
+      "description": "La serie disponible muestra un aumento de contratos menores publicados a partir de 2020.",
+      "detail": "El cambio en los registros puede responder a una evolución de las prácticas de publicación; no debe interpretarse automáticamente como un aumento equivalente de la actividad contractual. Más contexto en la metodología."
     },
     {
       "match": "Ayuntamiento de Alcázar de San Juan",
-      "badge": "En PLACSP desde abril 2018",
-      "title": "Entrada en vigor de la Ley 9/2017 y volcado progresivo de contratos menores",
-      "description": "Los registros en la plataforma estatal comienzan el 17 de abril de 2018 con la entrada en vigor de la Ley 9/2017 de Contratos del Sector Público (LCSP).",
-      "detail": "El menor número de contratos en 2018 (93) y 2019 (104) respecto a ejercicios posteriores (~150-195 al año) refleja la implantación técnica gradual de los sistemas de administración electrónica municipal para la remisión periódica y masiva de contratos menores a PLACSP, y no una menor actividad del consistorio."
+      "badge": "Primer registro PLACSP: abril 2018",
+      "title": "Inicio de los registros disponibles",
+      "description": "El primer registro localizado en la extracción de LicitAlcázar es del 17 de abril de 2018.",
+      "detail": "La fecha marca el inicio de la serie localizada, no acredita por sí sola que toda la contratación anterior o posterior esté recogida. Más contexto en la metodología."
     },
     {
       "match": "COMSERMANCHA",
-      "badge": "En PLACSP desde septiembre 2018",
-      "title": "Entidad supramunicipal en PLACSP desde finales de 2018",
-      "description": "La Mancomunidad comenzó a publicar en la plataforma estatal en septiembre de 2018 al adaptarse a las exigencias de la LCSP 9/2017.",
-      "detail": "Además de la cobertura temporal iniciada a finales de 2018, sus contratos corresponden a la gestión de residuos y servicios compartidos entre 21 municipios asociados, por lo que su presupuesto no constituye gasto municipal directo exclusivo de Alcázar."
+      "badge": "Primer registro PLACSP: septiembre 2018",
+      "title": "Entidad supramunicipal",
+      "description": "El primer registro localizado en la extracción es de septiembre de 2018.",
+      "detail": "COMSERMANCHA presta servicios compartidos a 21 municipios; su contratación no equivale a gasto exclusivo de Alcázar de San Juan. Más contexto en la metodología."
     },
     {
       "match": "Instituto Municipal de Deportes",
-      "badge": "Contratación centralizada",
-      "title": "Gestión centralizada mediante el Ayuntamiento de Alcázar",
-      "description": "El Instituto Municipal de Deportes (IMD) tramita la práctica totalidad de sus inversiones, obras y suministros a través de la contratación centralizada del propio Ayuntamiento de Alcázar de San Juan.",
-      "detail": "Este perfil se reserva para procedimientos y acuerdos marco específicos de gestión deportiva autónoma, lo que explica un volumen anual estable y acotado (entre 3 y 7 expedientes al año)."
+      "badge": "Contratación parcialmente centralizada",
+      "title": "Contratación a través del Ayuntamiento",
+      "description": "Parte de la contratación del Instituto Municipal de Deportes se tramita a través del Ayuntamiento.",
+      "detail": "Por ello, el perfil propio del Instituto no tiene por qué reflejar toda su actividad contractual. Más contexto en la metodología."
     }
   ],
   "authorityScopeNotices": [
