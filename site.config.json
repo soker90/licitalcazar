@@ -220,11 +220,11 @@
           "Para los ejercicios anteriores a marzo de 2018 no se dispone en esta extracción de una serie estructurada y homogénea equivalente a la actual. Los expedientes podían publicarse en perfiles de contratante y boletines oficiales con formatos distintos. Esta ausencia en la base de LicitAlcázar no debe interpretarse como ausencia de contratación; por ese motivo no se extrapolan cifras históricas que no puedan contrastarse con registros identificables.",
           "Las diferencias de volumen entre ejercicios pueden deberse tanto a cambios en la actividad contractual como a cambios en la publicación, la captura y la incorporación de perfiles a PLACSP. La tabla resume hitos observados en la extracción; no permite atribuir por sí sola las variaciones a una única causa:",
           "Organismo / Entidad · Primer contrato en PLACSP · Contratos 2018–2019 · Causa técnica del volumen inicial",
-          "Ayuntamiento de Alcázar · 17 de abril de 2018 · 197 (93 en 2018 + 104 en 2019) · Arranque de la LCSP 9/2017 (marzo 2018). Integración progresiva de los contratos menores mediante gestores electrónicos municipales.",
-          "Aguas de Alcázar · 28 de marzo de 2022 · 0 (sin registros 2018–2021) · Empresa mixta de aguas. No habilitó su perfil de contratante en PLACSP hasta marzo de 2022 (previamente tramitaba en portal propio).",
-          "Patronato Municipal de Cultura · Agosto de 2018 · 2 (1 en 2018 + 1 en 2019) · Inicialmente solo publicaba contratos mayores. A partir de 2020-2021 integró el volcado masivo de contratos menores artísticos y eventos (~60-80/año).",
-          "Mancomunidad COMSERMANCHA · 20 de septiembre de 2018 · 33 (19 en 2018 + 14 en 2019) · Entidad supramunicipal (21 municipios). Adaptación paulatina a PLACSP iniciada a finales del ejercicio 2018.",
-          "Instituto Municipal de Deportes · Agosto de 2018 · 6 (3 en 2018 + 3 en 2019) · Contratación habitualmente centralizada a través del propio Ayuntamiento de Alcázar.",
+          "Ayuntamiento de Alcázar · 17 de abril de 2018 · 197 (93 en 2018 + 104 en 2019) · Primer registro y recuentos observados en la extracción de LicitAlcázar; no acreditan por sí solos la integridad de la serie.",
+          "Aguas de Alcázar · 28 de marzo de 2022 · 0 (sin registros 2018–2021) · No se han localizado registros en la extracción para esos ejercicios; no equivale a demostrar que no hubiera contratación.",
+          "Patronato Municipal de Cultura · Agosto de 2018 · 2 (1 en 2018 + 1 en 2019) · El aumento posterior de registros no permite atribuir por sí solo el cambio a una causa única.",
+          "Mancomunidad COMSERMANCHA · 20 de septiembre de 2018 · 33 (19 en 2018 + 14 en 2019) · Entidad supramunicipal que presta servicios a 21 municipios; sus importes no son gasto exclusivo de Alcázar.",
+          "Instituto Municipal de Deportes · Agosto de 2018 · 6 (3 en 2018 + 3 en 2019) · Parte de su contratación puede figurar en el perfil del Ayuntamiento y no en el perfil propio.",
           "Otras administraciones territoriales adjudican obras y servicios ejecutados íntegramente dentro del término de Alcázar de San Juan (por ejemplo, el mantenimiento del Hospital General La Mancha Centro a través del SESCAM, centros educativos comarcales o la red de carreteras provinciales como la CR-1222).",
           "Portal de Datos Abiertos JCCM",
           "Explorados los volcados del portal datosabiertos.castillalamancha.es para contratos menores y mayores de Sanidad, Educación y Fomento con destino territorial en Alcázar.",
@@ -273,38 +273,38 @@
               "Organismo / Entidad",
               "Primer contrato en PLACSP",
               "Contratos 2018–2019",
-              "Causa técnica del volumen inicial"
+              "Contexto para interpretar la serie"
             ],
             "rows": [
               [
                 "Ayuntamiento de Alcázar",
                 "17 de abril de 2018",
                 "197 (93 en 2018 + 104 en 2019)",
-                "Arranque de la LCSP 9/2017 (marzo 2018). Integración progresiva de los contratos menores mediante gestores electrónicos municipales."
+                "La fecha corresponde al primer registro localizado en la extracción. Los recuentos reflejan publicaciones capturadas, no necesariamente toda la actividad contractual."
               ],
               [
                 "Aguas de Alcázar",
                 "28 de marzo de 2022",
                 "0 (sin registros 2018–2021)",
-                "Empresa mixta de aguas. No habilitó su perfil de contratante en PLACSP hasta marzo de 2022 (previamente tramitaba en portal propio)."
+                "No hay registros en esta extracción para 2018–2021. Esto no permite concluir que no hubiera contratación fuera de PLACSP."
               ],
               [
                 "Patronato Municipal de Cultura",
                 "Agosto de 2018",
                 "2 (1 en 2018 + 1 en 2019)",
-                "Inicialmente solo publicaba contratos mayores. A partir de 2020-2021 integró el volcado masivo de contratos menores artísticos y eventos (~60-80/año)."
+                "El número de registros aumenta en ejercicios posteriores. La serie, por sí sola, no permite atribuir el cambio a una causa única."
               ],
               [
                 "Mancomunidad COMSERMANCHA",
                 "20 de septiembre de 2018",
                 "33 (19 en 2018 + 14 en 2019)",
-                "Entidad supramunicipal (21 municipios). Adaptación paulatina a PLACSP iniciada a finales del ejercicio 2018."
+                "Entidad supramunicipal que presta servicios a 21 municipios; sus importes no son gasto exclusivo de Alcázar."
               ],
               [
                 "Instituto Municipal de Deportes",
                 "Agosto de 2018",
                 "6 (3 en 2018 + 3 en 2019)",
-                "Contratación habitualmente centralizada a través del propio Ayuntamiento de Alcázar."
+                "Los registros del perfil propio no tienen por qué recoger los expedientes tramitados desde el perfil del Ayuntamiento."
               ]
             ]
           },
