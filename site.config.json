@@ -112,8 +112,8 @@
   "scopePresentation": {
     "selectorTitle": "Filtrar por entidad:",
     "primary": {
-      "label": "Solo Ayuntamiento",
-      "shortLabel": "Solo Ayuntamiento",
+      "label": "Directa Municipal",
+      "shortLabel": "Directa Municipal",
       "description": "Muestra el dinero gestionado exclusivamente por la corporación municipal y sus entes locales (Aguas de Alcázar, Patronato Municipal de Cultura e Instituto Municipal de Deportes).",
       "tooltip": "Gasto gestionado directamente por el Ayuntamiento de Alcázar y sus organismos locales.",
       "noteTitle": "Estás consultando: Solo Ayuntamiento de Alcázar de San Juan.",
@@ -2094,7 +2094,7 @@
     "scopeNoteTitle": "Distinción de ámbito institucional:",
     "scopeNoteText": "Los organismos con Control Directo Municipal (Ayuntamiento, Aguas de Alcázar, Patronato de Cultura, IMD) corresponden en exclusiva a Alcázar de San Juan. La Mancomunidad COMSERMANCHA gestiona los residuos de 21 municipios asociados, por lo que su presupuesto no constituye gasto municipal directo.",
     "coverageNoteTitle": "Cobertura temporal histórica (2018–2019):",
-    "coverageNoteText": "Los datos provienen de los canales oficiales de PLACSP tras la entrada en vigor de la Ley 9/2017 (LCSP). El menor registro en 2018-2019 se debe a la incorporación escalonada de perfiles instrumentales (como Aguas de Alcázar en 2022) y la integración gradual de los contratos menores telemáticos.",
+    "coverageNoteText": "La serie disponible en LicitAlcázar recoge los registros localizados en la extracción de PLACSP. Las diferencias de volumen entre 2018 y 2019 y los ejercicios posteriores pueden responder tanto a la actividad contractual como a cambios en la publicación, la captura y la incorporación de perfiles; los datos disponibles no permiten atribuirlas a una causa única.",
     "coverageNoteLinkLabel": "Ver detalle en metodología",
     "coverageNoteLinkHref": "/metodologia#cobertura-temporal",
     "directScopeLabel": "Control Directo Municipal",
@@ -2151,7 +2151,7 @@
       "all": "Todos los entes consolidados"
     },
     "currentScopeLabels": {
-      "primary": "Solo Ayuntamiento",
+      "primary": "Directa Municipal",
       "associated": "Comsermancha",
       "all": "Total Consolidado"
     }
