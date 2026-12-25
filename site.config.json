@@ -112,8 +112,8 @@
   "scopePresentation": {
     "selectorTitle": "Filtrar por entidad:",
     "primary": {
-      "label": "Directa Municipal",
-      "shortLabel": "Directa Municipal",
+      "label": "Ámbito municipal",
+      "shortLabel": "Ámbito municipal",
       "description": "Muestra el dinero gestionado exclusivamente por la corporación municipal y sus entes locales (Aguas de Alcázar, Patronato Municipal de Cultura e Instituto Municipal de Deportes).",
       "tooltip": "Gasto gestionado directamente por el Ayuntamiento de Alcázar y sus organismos locales.",
       "noteTitle": "Estás consultando: Solo Ayuntamiento de Alcázar de San Juan.",
@@ -350,7 +350,7 @@
         "paragraphs": [
           "Aviso de relevancia presupuestaria: La Mancomunidad de Servicios Comsermancha tiene su sede institucional en Alcázar de San Juan (NIF P1300024E), pero presta servicio mancomunado a 21 municipios de las provincias de Ciudad Real, Toledo y Cuenca. Sus expedientes de gestión de residuos y maquinaria (que superan los 14 millones de euros) no constituyen gasto exclusivo del Ayuntamiento ni de la ciudadanía de Alcázar",
           "Para evitar distorsionar los agregados del gasto municipal y las comparativas de coste por habitante, LicitAlcázar clasifica cada contrato en dos ámbitos nítidos:",
-          "Directa Municipal",
+          "Ámbito municipal",
           "Contratos licitados y financiados directamente por el Ayuntamiento de Alcázar de San Juan y sus organismos autónomos o sociedades mercantiles dependientes: Aguas de Alcázar, Patronato Municipal de Cultura e Instituto Municipal de Deportes (IMD).",
           "Indirecta (Mancomunidad)",
           "Expedientes tramitados por la Mancomunidad de Servicios Comsermancha, cuyo coste es sufragado de forma mancomunada por los 21 municipios asociados. El explorador de licitaciones permite filtrar o aislar ambos ámbitos en todo momento."
@@ -371,7 +371,7 @@
           },
           {
             "type": "subcard",
-            "title": "Directa Municipal",
+            "title": "Ámbito municipal",
             "text": "Contratos licitados y financiados directamente por el Ayuntamiento de Alcázar de San Juan y sus organismos autónomos o sociedades mercantiles dependientes: Aguas de Alcázar, Patronato Municipal de Cultura e Instituto Municipal de Deportes (IMD).",
             "tone": "emerald",
             "columns": 2
@@ -2099,7 +2099,7 @@
     "coverageNoteLinkHref": "/metodologia#cobertura-temporal",
     "directScopeLabel": "Control Directo Municipal",
     "associatedScopeLabel": "Mancomunidad (21 municipios)",
-    "summaryDirectLabel": "Directa Municipal",
+    "summaryDirectLabel": "Ámbito municipal",
     "summaryAssociatedLabel": "Mancomunidad COMSERMANCHA",
     "summaryTotalLabel": "Gasto Público Consolidado",
     "summaryDirectDescription": "Gasto adjudicado propio municipal",
@@ -2132,7 +2132,7 @@
   "homeRiskDescription": "Señales estadísticas automáticas para identificar riesgos de concentración, bajas acusadas y concurrencia restringida en el gasto público de Alcázar de San Juan.",
   "analysisPresentation": {
     "scopeLabels": {
-      "primary": "Directa Municipal",
+      "primary": "Ámbito municipal",
       "associated": "Mancomunidad",
       "all": "todos"
     },
@@ -2146,12 +2146,12 @@
   "homeAuditDescription": "Señales estadísticas automáticas para identificar riesgos de concentración, bajas acusadas y concurrencia restringida en el gasto público de Alcázar.",
   "dataPresentation": {
     "scopeLabels": {
-      "primary": "Directa Municipal (Ayto, Aguas, Patronato, IMD)",
+      "primary": "Ámbito municipal (Ayto, Aguas, Patronato, IMD)",
       "associated": "Indirecta (Mancomunidad COMSERMANCHA)",
       "all": "Todos los entes consolidados"
     },
     "currentScopeLabels": {
-      "primary": "Directa Municipal",
+      "primary": "Ámbito municipal",
       "associated": "Comsermancha",
       "all": "Total Consolidado"
     }
