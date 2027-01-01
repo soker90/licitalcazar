@@ -60,7 +60,7 @@ jobs:
       - name: Validar base de datos y tests antes del commit
         run: |
           set -Eeuo pipefail
-          pnpm test
+          pnpm run test:ci
           pnpm run validate-db
 
       - name: Hacer commit y push si hay cambios
