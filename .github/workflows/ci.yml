@@ -30,6 +30,13 @@ jobs:
           submodules: recursive
           persist-credentials: false
 
+      - name: Verificar versión del submódulo adjudica
+        run: |
+          set -Eeuo pipefail
+          ACTUAL="$(git -C adjudica rev-parse HEAD)"
+          ESPERADA="0362013a9fa97c8c478ea8069de8a481b3392169"
+          test "$ACTUAL" = "$ESPERADA" || { echo "Submódulo adjudica inesperado: $ACTUAL (esperado $ESPERADA)"; exit 1; }
+
       - name: Configurar pnpm
         uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
         with:
