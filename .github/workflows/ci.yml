@@ -34,7 +34,7 @@ jobs:
         run: |
           set -Eeuo pipefail
           ACTUAL="$(git rev-parse HEAD)"
-          ESPERADA="0362013a9fa97c8c478ea8069de8a481b3392169"
+          ESPERADA="7475a0ddf76b5595d69dfe5fcf2f7c8d8d8d2ac5"
           test "$ACTUAL" = "$ESPERADA" || { echo "Submódulo adjudica inesperado: $ACTUAL (esperado $ESPERADA)"; exit 1; }
 
       - name: Configurar pnpm

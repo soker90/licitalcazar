@@ -63,14 +63,27 @@ jobs:
           pnpm run migrate-corporate-name-history
           pnpm run migrate-contract-identifiers
           YEAR="$(date -u +%Y)"
-          echo "📅 Sincronizando el año actual: ${YEAR}"
+          MONTH="$(date -u +%m)"
+          DAY="$(date -u +%d)"
+          YEARS="${YEAR}"
+
+          # Durante la primera semana de enero, PLACSP puede seguir publicando
+          # expedientes del ejercicio anterior. Sincronizar ambos ejercicios
+          # evita dejar diciembre del año anterior pendiente hasta el siguiente ciclo.
+          if [ "${MONTH}" = "01" ] && [ "${DAY}" -le 07 ]; then
+            PREVIOUS_YEAR="$((YEAR - 1))"
+            YEARS="${YEAR},${PREVIOUS_YEAR}"
+            echo "📅 Primera semana de enero: sincronizando ${YEAR} y ${PREVIOUS_YEAR}"
+          else
+            echo "📅 Sincronizando el año actual: ${YEAR}"
+          fi
 
           # UPSERT por expediente + órgano; los lotes solo se sustituyen cuando
           # PLACSP entrega una estructura explícita. Repetir el job es idempotente.
-          pnpm run sync -- --year="${YEAR}" --download
+          pnpm run sync -- --year="${YEARS}" --download
           pnpm run migrate-verified-contract-seeds
           pnpm run migrate-naturaleza-economica
-          pnpm run sync-modificaciones -- --year="${YEAR}"
+          pnpm run sync-modificaciones -- --year="${YEARS}"
           pnpm run migrate-verified-repairs
           pnpm run repair-verified-data
           pnpm run sync-documentos
