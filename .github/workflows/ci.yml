@@ -33,7 +33,7 @@ jobs:
       - name: Verificar versión del submódulo adjudica
         run: |
           set -Eeuo pipefail
-          ACTUAL="$(git -C adjudica rev-parse HEAD)"
+          ACTUAL="$(git rev-parse HEAD)"
           ESPERADA="0362013a9fa97c8c478ea8069de8a481b3392169"
           test "$ACTUAL" = "$ESPERADA" || { echo "Submódulo adjudica inesperado: $ACTUAL (esperado $ESPERADA)"; exit 1; }
 
