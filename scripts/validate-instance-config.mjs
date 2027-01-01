@@ -18,7 +18,7 @@ assert.equal(site.legalMunicipalSecretaryLabel, 'A la Secretaría General del Ay
 assert.equal(site.legalRegionalAuditBodyLabel, 'A la Cámara de Cuentas de Castilla-La Mancha (Ley 7/2021).');
 assert.deepEqual(site.exportFilenamePrefixes, { contracts: 'licitaciones', companies: 'empresas', audit: 'alertas_auditoria', defaultScope: 'alcazar', recurrentMinors: 'alcazar', fractioning: 'alcazar' });
 assert.equal(site.siteUrl, 'https://licitalcazar.vercel.app', 'the canonical URL must remain the current production domain');
-assert.equal(site.scopePresentation?.primary?.label, 'Ámbito municipal');
+assert.equal(site.scopePresentation?.primary?.label, 'Solo Ayuntamiento');
 assert.equal(site.scopePresentation?.associated?.label, 'Comsermancha (21 municipios)');
 assert.equal(site.scopePresentation?.associated?.enabled, true);
 assert.equal(site.scopePresentation?.all?.label, 'Total');
@@ -36,9 +36,9 @@ assert.ok(site.homeAuditDescription?.includes('gasto público de Alcázar'),
   'the homepage audit description must use the LicitAlcázar wording');
 assert.ok(site.homeAnnualEvolutionDescription?.includes('Alcázar de San Juan'));
 assert.ok(site.homeTopCompaniesDescription?.includes('Alcázar de San Juan'));
-assert.equal(site.analysisPresentation?.scopeLabels?.primary, 'Ámbito municipal');
+assert.equal(site.analysisPresentation?.scopeLabels?.primary, 'Directa Municipal');
 assert.equal(site.analysisPresentation?.methodologyLinkLabel, 'Criterio Comsermancha y Metodología');
-assert.equal(site.dataPresentation?.scopeLabels?.primary, 'Ámbito municipal (Ayto, Aguas, Patronato, IMD)');
+assert.equal(site.dataPresentation?.scopeLabels?.primary, 'Directa Municipal (Ayto, Aguas, Patronato, IMD)');
 assert.ok(site.scopePresentation?.primary?.noteTitle && site.scopePresentation?.associated?.noteTitle,
   'scope notes must explain the selected institutional scope');
 assert.equal(site.organismsPresentation?.title, 'Organismos y Entidades Públicas de Alcázar');
@@ -219,7 +219,7 @@ assert.ok(Array.isArray(historical.periods) && historical.periods.length > 0,
 assert.ok(Array.isArray(site.localSupplierNifs) && site.localSupplierNifs.length > 0,
   'the local supplier NIF catalogue must be configured');
 assert.deepEqual(site.analysisPresentation?.scopeLabels, {
-  primary: 'Ámbito municipal',
+  primary: 'Directa Municipal',
   associated: 'Mancomunidad',
   all: 'todos',
 }, 'analysis scope labels must match the legacy LicitAlcázar wording');
