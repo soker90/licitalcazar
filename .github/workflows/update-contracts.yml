@@ -84,8 +84,8 @@ jobs:
           pnpm run migrate-verified-contract-seeds
           pnpm run migrate-naturaleza-economica
           for SYNC_YEAR in ${YEARS//,/ }; do
-  pnpm run sync-modificaciones -- --year="${SYNC_YEAR}"
-done
+            pnpm run sync-modificaciones -- --year="${SYNC_YEAR}"
+          done
           pnpm run migrate-verified-repairs
           pnpm run repair-verified-data
           pnpm run sync-documentos
